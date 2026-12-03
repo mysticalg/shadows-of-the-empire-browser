@@ -102,3 +102,5 @@ additional context, but targets a prototype rather than this retail revision.
 [Three.js](https://github.com/mrdoob/three.js) is vendored with its MIT license.
 Original game artwork and data retain their respective owners' rights and are
 not covered by this project's code license. This is an unofficial fan project.
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
