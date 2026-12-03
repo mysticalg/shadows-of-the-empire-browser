@@ -1,0 +1,9 @@
+node_modules/
+local/
+*.z64
+*.n64
+*.v64
+*.bin
+*.zip
+test-results/
+site/
